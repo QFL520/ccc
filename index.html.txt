@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>梦幻西游任务测试</title>
+    <style>
+        /* 全局样式：清除默认边距，设置字体 */
+        body {
+            margin: 0;
+            padding: 10px;
+            font-family: "微软雅黑", sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        /* 顶部标题区 */
+        .top-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .top-header h2 {
+            color: #ff4400;
+            margin: 0;
+            font-size: 18px;
+        }
+        .top-header span {
+            color: #ff4400;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        /* 任务说明区 */
+        .task-desc {
+            margin-bottom: 15px;
+        }
+        .task-desc h3 {
+            color: #333;
+            font-size: 16px;
+            margin: 0 0 5px 0;
+            line-height: 1.5; /* 优化文字换行 */
+        }
+        .task-desc button {
+            background: #fff;
+            border: 1px solid #ff4400;
+            color: #ff4400;
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        /* 步骤区：统一容器样式 */
+        .step {
+            margin-bottom: 20px;
+            border: 1px solid #eee;
+            padding: 10px;
+            border-radius: 4px;
+            background: #fff;
+        }
+        .step h4 {
+            color: #333;
+            font-size: 14px;
+            margin: 0 0 10px 0;
+        }
+        .step p {
+            color: #666;
+            font-size: 13px;
+            margin: 5px 0;
+        }
+
+        /* 核心：流程图 vs 验证图 样式区分 */
+        /* 流程图片（操作指引图）：蓝色边框+“流程指引”标注 */
+        .flow-img {
+            max-width: 100%;
+            height: auto;
+            margin: 10px 0;
+            border: 2px solid #007bff; /* 蓝色边框=流程图 */
+            border-radius: 4px;
+        }
+        .flow-img + span {
+            color: #007bff;
+            font-size: 12px;
+            display: block;
+            margin: -8px 0 15px 5px;
+        }
+
+        /* 验证图片（用户需上传的截图）：灰色边框+“需上传验证”标注 */
+        .verify-img {
+            max-width: 100%;
+            height: auto;
+            margin: 10px 0;
+            border: 2px solid #666; /* 灰色边框=验证图 */
+            border-radius: 4px;
+        }
+        .verify-img + span {
+            color: #666;
+            font-size: 12px;
+            display: block;
+            margin: -8px 0 10px 5px;
+        }
+
+        /* 底部按钮区 */
+        .bottom-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        .bottom-buttons button {
+            padding: 6px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .reject {
+            background: #ff4400;
+            color: #fff;
+        }
+        .upload {
+            background: #ffc107;
+            color: #333;
+        }
+        .video-link {
+            background: #007bff;
+            color: #fff;
+            text-decoration: none;
+            padding: 6px 15px;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        /* 新增：文件选择控件样式（隐藏默认控件，用按钮触发） */
+        .file-input {
+            display: none; /* 隐藏原生input */
+        }
+        .custom-file-btn {
+            background: #007bff;
+            color: #fff;
+            padding: 6px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            display: inline-block;
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部标题区 -->
+    <div class="top-header">
+        <h2>梦幻西游任务测试，只限安卓设备</h2>
+        <span>点击反馈</span>
+    </div>
+
+    <!-- 任务说明区 -->
+    <div class="task-desc">
+        <h3>我给你简单讲一下这个操作
+就是你通过我们抖音渠道去下载游戏（网易游戏）
+下好进入游戏试玩15分钟左右就可以了
+一单游戏佣金10元
+
+要求：安卓手机  有耐心  细心   
+违规的抖音做不了
+不能用抖音极速版，火山版
+建议使用大号，小号权重低
+
+以上是大概流程+要求（具体以我带你实操为准）
+不做请，说一下谢谢配合！！！</h3>
+        <button>刷新</button>
+    </div>
+
+    <!-- 第一步 -->
+    <div class="step">
+        <h4>第一步：使用正版抖音扫码，禁止🚫火山版和极速版</h4>
+        <!-- 流程图：操作指引（蓝色边框） -->
+        < img src="https://via.placeholder.com/300" class="flow-img" alt="抖音扫码流程指引">
+        <span>👉 流程指引图：按此步骤操作</span>
+    </div>
+
+    <!-- 第二步 -->
+    <div class="step">
+        <h4>第二步：随机选择合集里的一个视频进入，视频播放完 然后点击左下角链接下载</h4>
+        <!-- 流程图：操作指引（蓝色边框） -->
+        < img src="https://via.placeholder.com/300" class="flow-img" alt="选择视频+下载流程指引">
+        <span>👉 流程指引图：按此步骤操作</span>
+    </div>
+
+    <!-- 第三步：插入流程图 + 验证图 + 上传控件 -->
+    <div class="step">
+        <h4>第三步：截图 安装完成。安装来源为“抖音”</h4>
+        <!-- 1. 流程图：告诉用户“怎么截图”的指引 -->
+        < img src="https://via.placeholder.com/300" class="flow-img" alt="安装完成截图流程指引">
+        <span>👉 流程指引图：按此步骤截图</span>
+       
+        <!-- 2. 验证图：用户需要上传的截图（灰色边框） -->
+        < img src="https://via.placeholder.com/300" class="verify-img" alt="安装完成验证截图">
+        <span>👉 需上传的验证图：你截图后在此处上传</span>
+
+       <!-- 新增：文件选择 + 上传按钮 -->
+        <input type="file" class="file-input" id="step3-file" accept="image/*">
+        <div class="custom-file-btn" onclick="document.getElementById('step3-file').click()">选择第三步截图</div>
+        <button onclick="uploadImage('step3')">上传第三步截图</button>
+    </div>
+
+    <!-- 第四步：插入流程图 + 验证图 + 上传控件 -->
+    <div class="step">
+        <h4>第四步：在主界面点击右上角的用户，截图时往下拉一点屏幕漏出时间</h4>
+        <p>注：请24小时内不要删除！</p >
+        <!-- 1. 流程图：操作指引 -->
+        < img src="https://via.placeholder.com/300" class="flow-img" alt="点击用户+漏出时间截图指引">
+        <span>👉 流程指引图：按此步骤操作并截图</span>
+       
+        <!-- 2. 验证图：用户需上传的截图 -->
+        < img src="https://via.placeholder.com/300" class="verify-img" alt="主界面用户截图验证">
+        <span>👉 需上传的验证图：你截图后在此处上传</span>
+
+        <!-- 新增：文件选择 + 上传按钮 -->
+        <input type="file" class="file-input" id="step4-file" accept="image/*">
+        <div class="custom-file-btn" onclick="document.getElementById('step4-file').click()">选择第四步截图</div>
+        <button onclick="uploadImage('step4')">上传第四步截图</button>
+    </div>
+
+    <!-- 第五步：插入流程图 + 验证图 + 上传控件 -->
+    <div class="step">
+        <h4>第五步：点击已有角色，截图漏出时间</h4>
+        <p>注：请24小时内不要删除！</p >
+        <!-- 1. 流程图：操作指引 -->
+        < img src="https://via.placeholder.com/300" class="flow-img" alt="点击已有角色截图指引">
+        <span>👉 流程指引图：按此步骤操作并截图</span>
+       
+        <!-- 2. 验证图：用户需上传的截图 -->
+        < img src="https://via.placeholder.com/300" class="verify-img" alt="已有角色截图验证">
+        <span>👉 需上传的验证图：你截图后在此处上传</span>
+
+        <!-- 新增：文件选择 + 上传按钮 -->
+        <input type="file" class="file-input" id="step5-file" accept="image/*">
+        <div class="custom-file-btn" onclick="document.getElementById('step5-file').click()">选择第五步截图</div>
+        <button onclick="uploadImage('step5')">上传第五步截图</button>
+    </div>
+
+    <!-- 第六步：插入流程图 + 验证图 + 上传控件 -->
+    <div class="step">
+        <h4>第六步：进入游戏打到12级截图，截图同样需要看到时间</h4>
+        <p>注：请24小时内不要删除！</p >
+        <!-- 1. 流程图：操作指引（比如“如何查看等级”“怎么截图漏时间”） -->
+        < img src="https://via.placeholder.com/300" class="flow-img" alt="打到12级截图指引">
+        <span>👉 流程指引图：按此步骤升级并截图</span>
+       
+        <!-- 2. 验证图：用户需上传的截图 -->
+        < img src="https://via.placeholder.com/300" class="verify-img" alt="12级截图验证">
+        <span>👉 需上传的验证图：你截图后在此处上传</span>
+
+        <!-- 新增：文件选择 + 上传按钮 -->
+        <input type="file" class="file-input" id="step6-file" accept="image/*">
+        <div class="custom-file-btn" onclick="document.getElementById('step6-file').click()">选择第六步截图</div>
+        <button onclick="uploadImage('step6')">上传第六步截图</button>
+    </div>
+
+    <!-- 底部按钮区 -->
+    <div class="bottom-buttons">
+        <button class="reject">驳回原因</button>
+        <button class="upload">重新上传</button>
+        <a href=" " class="video-link">查看详细视频教程</a >
+    </div>
+
+    <script>
+        // 按钮交互：刷新
+        document.querySelector('.task-desc button').addEventListener('click', function() {
+            alert('页面已刷新');
+        });
+
+        // 核心：上传图片到后端的通用函数
+        function uploadImage(stepName) {
+            // 1. 获取用户选择的文件
+            const fileInput = document.getElementById(`${stepName}-file`);
+            const file = fileInput.files[0];
+
+            if (!file) {
+                alert('请先选择图片！');
+                return;
+            }
+
+            // 2. 封装 FormData（包含文件和步骤标识）
+            const formData = new FormData();
+            formData.append('screenshot', file);
+            formData.append('step', stepName);
+
+            // 3. 调用后端上传接口（需确保后端地址正确，且服务已启动）
+            fetch('http://localhost:3000/upload-task', {
+                method: 'POST',
+                body: formData
+            })
+            .then(res => res.json())
+            .then(data => {
+                alert(`步骤 ${stepName} 上传成功！后端返回：${JSON.stringify(data)}`);
+            })
+            .catch(err => {
+                alert(`上传失败：${err.message}\n请检查后端是否启动，地址是否为 http://localhost:3000`);
+            });
+        }
+    </script>
+</body>
+</html>
